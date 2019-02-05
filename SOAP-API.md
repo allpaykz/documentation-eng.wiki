@@ -4,8 +4,8 @@ All requests and responses are signed and validated.
 
 ### Java API Uses
 
-An example of an API that can be used can be found here: [client creation](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/allpay-public-soap/allpay-public-soap-demo/src/main/java/kz/allpay/soap/demo/CashInServlet.java#L77) and [call](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/allpay-public-soap/allpay-public-soap-demo/src/main/java/kz/allpay/soap/demo/CashInServlet.java#L96)
-The very logic of adding meta information and signature is [here](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/allpay-public-soap/allpay-public-soap-common/src/main/java/kz/allpay/mfs/ws/soap/handlers/SecuritySoapHandlerClient.java) and [here](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/webshop-integration/webshop-integration-keypair/src/main/java/kz/allpay/mfs/webshop/signature/SignatureUtils.java#L70)
+An example of an API that can be used can be found here: [client creation](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/allpay-public-soap/allpay-public-soap-demo/src/main/java/kz/allpay/soap/demo/CashInServlet.java#L77) and [call](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/allpay-public-soap/allpay-public-soap-demo/src/main/java/kz/allpay/soap/demo/CashInServlet.java#L96).
+The itself logic of adding meta information and signature is [here](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/allpay-public-soap/allpay-public-soap-common/src/main/java/kz/allpay/mfs/ws/soap/handlers/SecuritySoapHandlerClient.java) and [here](https://github.com/allpaykz/allpay-public/blob/246a0a7975821a1ab5a51056239b6310aea6746b/webshop-integration/webshop-integration-keypair/src/main/java/kz/allpay/mfs/webshop/signature/SignatureUtils.java#L70)
 
 ### Signature implementation in other languages
 
