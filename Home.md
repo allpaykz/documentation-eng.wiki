@@ -2,7 +2,7 @@
 
 ![](https://allpay.kz/frontend/main/images/bg_1_c.png)
 
-Here you will find a technical description of business processes [allpay](https://allpay.kz/)and a description of public API.
+Here you will find a technical description of business processes [allpay](https://allpay.kz/) and a description of public API.
 This document is intended for developers who want to integrate with the allpay payment system.
 
 This section is used for easy navigation and contains a listing of all available integrations in the allpay system. Each paragraph consists of
