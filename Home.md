@@ -15,8 +15,7 @@ This section is used for easy navigation and contains a listing of all available
 | Role | Description |
 | --- | --- |
 | Customer | An individual registered in the allpay system, the owner of an electronic wallet and electronic money |
-| 
-Agent | Legal entity or individual entrepreneur, registered in the system allpay, which carries out the replenishment and withdrawal of electronic money from customers wallets |
+| Agent | Legal entity or individual entrepreneur, registered in the system allpay, which carries out the replenishment and withdrawal of electronic money from customers wallets |
 | Merchant | Legal entity or individual entrepreneur registered in the allpay system, accepting allpay electronic money as payment for goods and services |
 
 ### 1. Terminal operations. Replenishment.
