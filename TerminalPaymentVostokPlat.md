@@ -6,8 +6,8 @@ Address on [beta](http://beta.allpay.kz/allpay-public-soap/transaction-managemen
 
 To check the status of the subscriber, the Terminal sends a subscriber status verification request containing the following information:
 
-- personal account number in “Department of housing and communal services of EKR” LLP (technical field name: utilityAccountNumber);
-- Telephone number (technical field name: userName).
+- personal account number in “Department of housing and communal services of EKR” LLP (field name: utilityAccountNumber);
+- Telephone number (field name: userName).
 
 Request example:
 
@@ -38,14 +38,14 @@ Request example:
 
 Positive response contains the following data:
 
-- Name of apartment owner (technical field name: flatOwnerFullName);
-- apartment address (technical field name: flatAddress);
-- amount of debt or overpayment as of the first calendar day of the month (technical field name: atMonthStartAmount);
-- date of subscriber status check (technical field name: debtOverpaymentDate);
-- amount of accrual in the current month (technical field name: monthlyAmount);
-- payment amount in the current month (technical field name: currentMonthPaymentAmount);
-- payment amount (technical field name: currentAmount);
-- maximum allowable payment amount (technical field name: availableAgentBalance).
+- Name of apartment owner (field name: flatOwnerFullName);
+- apartment address (field name: flatAddress);
+- amount of debt or overpayment as of the first calendar day of the month (field name: atMonthStartAmount);
+- date of subscriber status check (field name: debtOverpaymentDate);
+- amount of accrual in the current month (field name: monthlyAmount);
+- payment amount in the current month (field name: currentMonthPaymentAmount);
+- payment amount (field name: currentAmount);
+- maximum allowable payment amount (field name: availableAgentBalance).
 
 <br/>
 Based on the data received in the response, the Agent must show the Payer in the terminal the following information:
@@ -146,12 +146,12 @@ Positive response:
 
 To transfer the payment made by the subscriber, the system sends a request containing the following information:
 
- - personal account number in “ZHEU VKO” LLP (technical field name: utilityAccountNumber);
- - mobile phone number (technical field name: userName);
- - amount to be credited to the personal account (technical name of the field: amount);
- - amount of funds accepted from the payer, including commission (technical field name: fullAmount);
- - terminal transaction number (technical field name: rrn, must be unique in the context of the merchant. In other words, rrn + requester - we are unique);
- - payment date (technical field name: valueDate);
+ - personal account number in “ZHEU VKO” LLP (field name: utilityAccountNumber);
+ - mobile phone number (field name: userName);
+ - amount to be credited to the personal account (name of the field: amount);
+ - amount of funds accepted from the payer, including commission (field name: fullAmount);
+ - terminal transaction number (field name: rrn, must be unique in the context of the merchant. In other words, rrn + requester - we are unique);
+ - payment date (field name: valueDate);
 
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ns="http://www.allpay.kz/mfs/soap/TransactionManagement/1.1">
