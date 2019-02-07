@@ -1,6 +1,6 @@
 ### Payment through terminals interaction description - withdrawal via client token
 
-Address on [beta](http://beta.allpay.kz/allpay-public-soap/CashOutTransactionManagementService?wsdl) and [prod](http://mfs.allpay.kz/allpay-public-soap/CashOutTransactionManagementService?wsdl)
+Address on [alpha](http://alpha.allpay.kz/allpay-public-soap/CashOutTransactionManagementService?wsdl), [beta](http://beta.allpay.kz/allpay-public-soap/CashOutTransactionManagementService?wsdl) and [prod](http://mfs.allpay.kz/allpay-public-soap/CashOutTransactionManagementService?wsdl)
 
 ### 1.1 An example of a request to verify the possibility of a transaction (checkCashOut)
 
