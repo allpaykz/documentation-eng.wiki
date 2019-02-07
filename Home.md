@@ -85,6 +85,6 @@ This integration implies that the system allpay is the initiator of the payment,
 
 This operation can be used to withdraw from the account of an arbitrary client of the allpay system at the request of the agent system. It is essentially a transfer of money in favor of the agent. Electronic money as a result of the operation will be deducted from the client account. Withdrawal requires a client token.
 
- - [Request Signing Information]](SOAP-API)
+ - [Request Signing Information](SOAP-API)
  - [General description of terminal payments](TerminalPayment)
  - [Description of the withdrawal API through terminal via client token](TerminalPaymentCashOut_ClientToken)
