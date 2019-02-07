@@ -1,4 +1,4 @@
-### Description of interaction for payment through terminals - replenishment
+### Description of interaction for payment through terminals - replenishment (cashIn)
 
 Address on [beta](http://beta.allpay.kz/allpay-public-soap/cash-in-transaction-management/v1.1?wsdl) and [prod](http://mfs.allpay.kz/allpay-public-soap/cash-in-transaction-management/v1.1?wsdl)
 
