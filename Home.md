@@ -55,17 +55,7 @@ Upon receipt of the money, the merchant replenishes the account in whose favor t
  - [Request Signing Information](SOAP-API)
  - [Description of the service payment API](%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%B0%D0%BF%D0%B8-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2)
 
-### 4. Connect allpay as a payment option to your store.
-
-<img src="http://yuml.me/diagram/activity/[Client]->(Pay by terminal id)->[Merchant(you)]"
-     title="Payment of merchant goods or services from the client’s wallet"
-     alt="Payment of merchant goods or services from the client’s wallet">
-
-This operation allows you to redirect the client to the allpay website to pay for merchant goods or services in the style of PayPal. A request is made on the merchant's website and the client is redirected to the allpay website for payment. After payment, allpay system notifies the merchant website of successful payment.
-
- - [Description of allpay connection API for payment](%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82-API-%D0%9C%D0%B5%D1%80%D1%87%D0%B0%D0%BD%D1%82%D0%B0%D0%BC)
-
-### 5. Connect to allpay as a merchant (service provider)
+### 4. Connect to allpay as a merchant (service provider)
 
 <img src="http://yuml.me/diagram/activity/[Client]->(Pay for services)->[Merchant(you)]"
      title="Transfer of money from the allpay system to the merchant for payment for utilities and other services"
@@ -74,13 +64,5 @@ This operation allows you to redirect the client to the allpay website to pay fo
 This integration implies that the system allpay is the initiator of the payment, while you are a service provider.
 
  - There are no service requirements here because we usually integrate with providers.
-
-### 6. Withdrawing from client’s account in favor of agent (out of date)
-
-<img src="http://yuml.me/diagram/activity/[Client]->(Cash Out)->[Agent(you)]"
-     title="Transfer of money from the client to the agent"
-     alt="Transfer of money from the client to the agent">
-
-This integration allows the merchant to withdraw money from the client when the client provides a one-time password that can be generated in the allpay mobile application by the client. In this integration, unlike other agents, the agent system manages the life cycle of transactions and must suspend or reject transactions.
 
 - [API refill and withdrawal API](https://github.com/allpaykz/allpay-public/wiki/%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82-API-%D0%90%D0%B3%D0%B5%D0%BD%D1%82%D0%B0)
