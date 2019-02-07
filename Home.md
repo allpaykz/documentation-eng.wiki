@@ -40,7 +40,7 @@ This operation allows you to pay to the specified terminal. Money is debited fro
 
  - [Request Signing Information](SOAP-API)
  - [General description of terminal payments](TerminalPayment)
- - [Description API replenishment through the terminal](TerminalPaymentPayForGoods)
+ - [Description API replenishment through the terminal](TerminalPaymentPayForGoods) - (Not translated yet)
 
 ### 3. Terminal payment services.
 
@@ -53,7 +53,7 @@ This operation allows you to pay for services. Under the services meant, utiliti
 Upon receipt of the money, the merchant replenishes the account in whose favor the payment was made(already out of the allpay system).
 
  - [Request Signing Information](SOAP-API)
- - [Description of the service payment API](%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%B0%D0%BF%D0%B8-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2)
+ - [Description of the service payment API](%D0%9E%D0%BF%D0%BB%D0%B0%D1%82%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-%D0%B0%D0%BF%D0%B8-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2)  - (Not translated yet)
 
 ### 4. Connect to allpay as a merchant (service provider)
 
