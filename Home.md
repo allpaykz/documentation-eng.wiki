@@ -76,3 +76,15 @@ This integration implies that the system allpay is the initiator of the payment,
  - There are no service requirements here because we usually integrate with providers.
 
 - [API refill and withdrawal API](https://github.com/allpaykz/allpay-public/wiki/%D0%A0%D0%B5%D0%B3%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82-API-%D0%90%D0%B3%D0%B5%D0%BD%D1%82%D0%B0)
+
+### 6. Terminal Operations. Withdrawal via client token.
+
+<img src="http://yuml.me/diagram/activity/[Client]->(Cash out)->[Agent(you)]"
+     title="Transfer of money from client to agent"
+     alt="Transfer of money from client to agent">
+
+This operation can be used to withdraw from the account of an arbitrary client of the allpay system at the request of the agent system. It is essentially a transfer of money in favor of the agent. Electronic money as a result of the operation will be deducted from the client account. Withdrawal requires a client token.
+
+ - [Request Signing Information]](SOAP-API)
+ - [General description of terminal payments](TerminalPayment)
+ - [Description of the withdrawal API through terminal via client token](TerminalPaymentCashOut_ClientToken)
